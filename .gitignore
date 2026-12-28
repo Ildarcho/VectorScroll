@@ -1,0 +1,8 @@
+/build/
+.DS_Store
+*.app/
+*.dmg
+*.pkg
+*.zip
+xcuserdata/
+*.xcuserstate
